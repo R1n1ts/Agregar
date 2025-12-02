@@ -11,7 +11,7 @@ export default function App() {
   const [cargando, setCargando] = useState(true);
   const [nombre, setNombre] = useState("");
   const [pasatiempo, setPasatiempo] = useState("");
-
+  
   // Función para obtener usuarios (sacada fuera del useEffect)
   const obtenerUsuarios = async () => {
     try {
